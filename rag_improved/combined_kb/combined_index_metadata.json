@@ -1,0 +1,25 @@
+{
+  "built_at": "2026-12-06T00:32:59.020378",
+  "model_name": "BAAI/bge-base-en-v1.5",
+  "embedding_dimension": 768,
+  "index_type": "IndexFlatIP",
+  "similarity_metric": "cosine (via inner product on normalized vectors)",
+  "num_vectors": 1932,
+  "num_chunks": 1932,
+  "num_faa_chunks": 1599,
+  "num_pdm_chunks": 333,
+  "faa_index_range": [
+    0,
+    1598
+  ],
+  "pdm_index_range": [
+    1599,
+    1931
+  ],
+  "bm25_corpus_size": 1932,
+  "alignment_checks_passed": 60,
+  "embed_time_seconds": 54.01,
+  "bm25_build_time_seconds": 0.38,
+  "production_faa_sha256_verified_unchanged": true,
+  "backup_dir": "rag_improved/backup_pre_pdm_integration"
+}
