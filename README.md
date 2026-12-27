@@ -1,6 +1,36 @@
-# Aircraft Engine Predictive Maintenance System
+<div align="center">
+
+<img src="docs/media/banner.svg" alt="AeroEngine AI — Aircraft Engine Predictive Maintenance" width="900" />
+
+# AeroEngine AI
+
+**Uncertainty-aware engine health prediction meets evidence-grounded maintenance intelligence.**
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![FAISS](https://img.shields.io/badge/Retrieval-FAISS%20%2B%20BM25-2563eb) ![Gemini](https://img.shields.io/badge/LLM-Gemini-6366f1) ![Dataset](https://img.shields.io/badge/NASA-C--MAPSS-475569)
+
+[Overview](#overview) · [Demo](#system-preview) · [Architecture](#architecture) · [Benchmarks](#evaluation) · [Quick start](#local-setup)
+
+</div>
+
+## Overview
 
 Research prototype combining time-series deep learning with evidence-grounded maintenance assistance. It estimates Remaining Useful Life (RUL) from turbofan sensor telemetry and uses hybrid retrieval and Gemini to explain predictions and answer maintenance questions.
+
+## System preview
+
+<div align="center">
+<img src="docs/media/workflow.gif" alt="Animated illustration of engine telemetry analysis and maintenance retrieval" width="900" />
+</div>
+
+*Animated workflow illustration, not a recording of the running application or live inference. A hosted interactive demo is not currently available.*
+
+## At a glance
+
+| 13.62 cycles | 10.23 cycles | 90.46% | 99.63% |
+|:---:|:---:|:---:|:---:|
+| Ensemble RMSE | Ensemble MAE | Reported RAG correctness | Reported RAG faithfulness |
+
+See [evaluation](#evaluation) for test scope, independent validation and caveats.
 
 ## Architecture
 
