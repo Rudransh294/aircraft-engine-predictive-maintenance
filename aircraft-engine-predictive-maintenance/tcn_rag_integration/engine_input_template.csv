@@ -1,7 +1,0 @@
-# Aero Engine Custom RUL Prediction — CSV Input Template (NASA C-MAPSS FD001 TCN v2 / Ensemble)
-# Minimum historical sequence length: 30 consecutive operating cycles per engine (60+ cycles recommended for unpadded TCN-60).
-# Do NOT leave missing/NaN cells or duplicate cycle numbers. Single-cycle inputs are rejected.
-# Expected feature order & C-MAPSS native units: engine_id (int), cycle (int >=1), setting_1 (alt: ft), setting_2 (Mach: -), sensor_2 (T24: °R), sensor_3 (T30: °R), sensor_4 (T50: °R), sensor_6 (P15: psia), sensor_7 (P30: psia), sensor_8 (Nf: rpm), sensor_9 (Nc: rpm), sensor_11 (Ps30: psia), sensor_12 (phi: pps/psi), sensor_13 (NRf: rpm), sensor_14 (NRc: rpm), sensor_15 (BPR: -), sensor_17 (htBleed: -), sensor_20 (W31: lbm/s), sensor_21 (W32: lbm/s)
-# NOTE: This model was trained exclusively on simulated NASA C-MAPSS FD001 data (sea-level condition, HPC fault mode).
-#
-engine_id,cycle,setting_1,setting_2,sensor_2,sensor_3,sensor_4,sensor_6,sensor_7,sensor_8,sensor_9,sensor_11,sensor_12,sensor_13,sensor_14,sensor_15,sensor_17,sensor_20,sensor_21
