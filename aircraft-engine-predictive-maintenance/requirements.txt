@@ -1,0 +1,25 @@
+# Aero Engine AI — Python Dependencies (tested on Python 3.13 / macOS Apple Silicon)
+
+# Deep Learning, TCN Prognostics & Scientific Computing
+torch>=2.1.0
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+joblib>=1.3.0
+shap>=0.45.0
+
+# Hybrid RAG Retrieval (Dense FAISS + Sparse BM25 + Cross-Encoder Reranking)
+faiss-cpu>=1.8.0
+rank-bm25>=0.2.2
+sentence-transformers>=3.0.0
+
+# LLM Generation, Web App & Persistence
+google-genai>=1.0.0
+flask>=3.0.0
+sqlalchemy>=2.0.0
+python-dotenv>=1.0.0
+pypdf>=4.0.0
+
+# Testing
+pytest>=8.0.0
